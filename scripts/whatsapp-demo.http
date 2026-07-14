@@ -1,0 +1,17 @@
+### Simulate WhatsApp webhook payload for text
+POST http://localhost:3000/api/whatsapp/webhook
+Content-Type: application/json
+
+{
+  "From": "whatsapp:+919999999999",
+  "Body": "bhai ki shaadi ke liye kurta"
+}
+
+### Simulate WhatsApp webhook payload for image
+POST http://localhost:3000/api/whatsapp/webhook
+Content-Type: application/json
+
+{
+  "From": "whatsapp:+919999999999",
+  "MediaUrl0": "https://example.com/sample-image.jpg"
+}
